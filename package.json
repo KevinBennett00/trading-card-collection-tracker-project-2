@@ -1,0 +1,15 @@
+{
+  "name": "trading-card-collection-tracker-project-2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "COMP 4420 Project 2: Node.js trading card collection tracker",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "build": "node scripts/check-syntax.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
