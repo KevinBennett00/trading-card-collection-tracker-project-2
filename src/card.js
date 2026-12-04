@@ -47,4 +47,4 @@ function createCard(fields) {
   return Object.freeze(card);
 }
 
-module.exports = { createCard, CardValidationError };
+module.exports = { createCard, CardValidationError, fieldLabels };
